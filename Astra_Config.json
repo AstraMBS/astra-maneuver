@@ -1,0 +1,62 @@
+{
+  "Astra_Maneuver_Enterprise_Edition": {
+    "License": "Proprietary IP - Astra Core | Mohammed Baqer Saad Jawad Al-Nidawi",
+    "Global_Settings": {
+      "Default_Tab_Thickness_mm": 1.5,
+      "Default_Tab_Length_mm": 20.0,
+      "Sharp_Angle_Threshold_Deg": 40.0,
+      "Safety_Height_Z_mm": 20.0,
+      "Tab_Injection_Mode": "Perimeter_Midpoint_Adaptive",
+      "Feed_Ramp_Duration_ms": 150
+    },
+    "Supported_Robotic_Profiles": {
+      "KUKA_KR_Quantum": {
+        "Max_Spindle_RPM": 24000,
+        "Optimal_CW_Spindle_Command": "M03",
+        "Counter_Climb_Command": "G03",
+        "Kinematic_Feed_Reduction_Factor": 0.55,
+        "Max_Feed_Rate_mm_min": 12000,
+        "Acceleration_Profile": "Quintic_Smooth"
+      },
+      "ABB_IRB_6700": {
+        "Max_Spindle_RPM": 18000,
+        "Optimal_CW_Spindle_Command": "M03",
+        "Counter_Climb_Command": "G03",
+        "Kinematic_Feed_Reduction_Factor": 0.5,
+        "Max_Feed_Rate_mm_min": 10000,
+        "Acceleration_Profile": "S_Curve"
+      },
+      "Fanuc_M20iA": {
+        "Max_Spindle_RPM": 20000,
+        "Optimal_CW_Spindle_Command": "M03",
+        "Counter_Climb_Command": "G03",
+        "Kinematic_Feed_Reduction_Factor": 0.6,
+        "Max_Feed_Rate_mm_min": 9000,
+        "Acceleration_Profile": "Trapezoidal"
+      }
+    },
+    "Material_Profiles": {
+      "MDF_High_Density": {
+        "Target_Spindle_Speed_RPM": 18000,
+        "Auto_Clamping_Downward_Force_Factor": 1.2,
+        "Chip_Load_mm": 0.12,
+        "Tool_Diameter_mm": 6.0,
+        "Flutes": 2
+      },
+      "Natural_Oak_Hardwood": {
+        "Target_Spindle_Speed_RPM": 16000,
+        "Auto_Clamping_Downward_Force_Factor": 1.5,
+        "Chip_Load_mm": 0.08,
+        "Tool_Diameter_mm": 4.0,
+        "Flutes": 3
+      },
+      "Aluminum_6061": {
+        "Target_Spindle_Speed_RPM": 22000,
+        "Auto_Clamping_Downward_Force_Factor": 1.0,
+        "Chip_Load_mm": 0.05,
+        "Tool_Diameter_mm": 3.0,
+        "Flutes": 3
+      }
+    }
+  }
+}
